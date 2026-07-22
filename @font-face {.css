@@ -1,0 +1,1405 @@
+@font-face {
+  font-family: Reckless;
+  src: url(fonts/RecklessCondensedS-TRIAL-Book.woff);
+}
+
+@font-face {
+  font-family: roboto-mono;
+  src: url("fonts/RobotoMono-Regular.ttf");
+}
+
+@font-face {
+  font-family: figtree;
+  src: url("fonts/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2");
+}
+
+@font-face {
+  font-family: midnight;
+  src: url("fonts/midnight-sans-rd-12-medium-trial.otf");
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fbf9eb;
+}
+
+nav {
+  width: 100%;
+  background-color: #fffefb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  font-family: Reckless;
+  font-size: 0.8rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+nav i {
+  width: 33%;
+  font-size: 2rem;
+}
+
+nav .nav-part-1 {
+  display: flex;
+  gap: 1rem;
+  width: 33%;
+  display: none;
+}
+
+.nav-part-1 h3 {
+  font-weight: 300;
+}
+
+.nav-part-3 h3 {
+  font-weight: 300;
+  display: none;
+}
+
+nav .nav-part-2 {
+  width: 20%;
+  height: auto;
+  display: flex;
+}
+
+.nav-part-2 img {
+  width: 100%;
+  object-fit: cover;
+}
+
+nav .nav-part-3 {
+  display: flex;
+  width: 33%;
+  gap: 2rem;
+  align-items: center;
+  justify-content: end;
+}
+
+.nav-part-3 svg {
+  width: 30px;
+  height: 30px;
+}
+
+#section-1 {
+  width: 100%;
+  height: 85vh;
+  background-image: url("images/AlpineBerry_mobile.webp");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 1rem 1rem;
+  color: white;
+  gap: 1rem;
+  text-align: center;
+  border-bottom: 1px solid black;
+}
+
+#section-1 h1 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  font-weight: 500;
+  font-family: Reckless;
+}
+
+#section-1 p {
+  font-size: clamp(1.2rem, 1vw, 1rem);
+  font-weight: 400;
+  font-family: figtree;
+}
+
+#section-1 button {
+  width: 100%;
+  padding: 1.2rem;
+  border: none;
+  background-color: #2a2857;
+  color: white;
+  border-radius: 1.2rem;
+  font-family: figtree;
+  font-size: 1.1rem;
+}
+
+#section-2 {
+  width: 100%;
+  min-height: 100vh;
+  padding: 7rem 1rem;
+}
+
+#section-2 .section2-text {
+  font-family: Reckless;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section2-text h1 {
+  font-size: clamp(2.2rem, 8vw, 3.5rem);
+  font-weight: 300;
+  width: 80%;
+  text-align: center;
+}
+
+#section-2 > button {
+  padding: 0.1rem 0.5rem;
+  font-family: midnight;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  background-color: #daaeea;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  border-radius: 0.5rem;
+  margin-top: 5rem;
+  rotate: -4deg;
+}
+
+#section-2 .card-container {
+  width: 100%;
+  padding: 2rem 0;
+  display: flex;
+  overflow-x: auto;
+  gap: 1.3rem;
+}
+
+
+.card-container ::-webkit-scrollbar{
+    display: none;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top {
+  width: 100%;
+  height: 50vh;
+  background-color: #c1ee91;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top:hover img {
+  scale: 1.1;
+}
+
+.card-top img {
+  width: 90%;
+  height: 75%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+
+
+/* card 2 */
+
+.card2{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top2 {
+  width: 100%;
+  height: 50vh;
+  background-color: #C8E892;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text2 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text2 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text2 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text2 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top2:hover img {
+  scale: 1.1;
+}
+
+.card-top2 img {
+  width: 90%;
+  height: 75%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm2{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm2 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm2 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm2  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+
+/* card 3 */
+
+.card3{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top3 {
+  width: 100%;
+  height: 50vh;
+  background-color: #B0E8C1;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text3 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text3 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text3 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text3 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top3:hover img {
+  scale: 1.1;
+}
+
+.card-top3 img {
+  width: 90%;
+  height: 75%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm3{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm3 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm3 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm3  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+
+/* card 4 */
+
+.card4{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top4 {
+  width: 100%;
+  height: 50vh;
+  background-color: #CCE3FF;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text4 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text4 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text4 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text4 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top4:hover img {
+  scale: 1.1;
+}
+
+.card-top4 img {
+  width: 90%;
+  height: 75%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm4{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm4 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm4 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm4  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+/* card 5 */
+
+
+.card5{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top5 {
+  width: 100%;
+  height: 50vh;
+  background-color: #FFD884;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text5 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text5 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text5 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text5 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top5:hover img {
+  scale: 1.1;
+}
+
+.card-top5 img {
+  width: 90%;
+  height: 75%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm5{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm5 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm5 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm5  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+/* card 6 */
+
+
+.card6{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top6 {
+  width: 100%;
+  height: 50vh;
+  background-color: #C1E4F8;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text6 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text6 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text6 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text6 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top6:hover img {
+  scale: 1.1;
+}
+
+.card-top6 img {
+  width: 90%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm6{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm6 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm6 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm6  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+/* card 7 */
+
+
+
+.card7{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top7 {
+  width: 100%;
+  height: 50vh;
+  background-color: #C0E571;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text7 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text7 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text7 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text7 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top7:hover img {
+  scale: 1.1;
+}
+
+.card-top7 img {
+  width: 90%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm7{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm7 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm7 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm7  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+/* card 8 */
+
+
+.card8{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top8 {
+  width: 100%;
+  height: 50vh;
+  background-color: #FFCB96;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text8 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text8 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text8 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text8 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top8:hover img {
+  scale: 1.1;
+}
+
+.card-top8 img {
+  width: 90%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm8{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm8 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm8 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm8  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+/* card 9 */
+
+
+.card9{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top9 {
+  width: 100%;
+  height: 50vh;
+  background-color: #FFD1B8;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text9 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text9 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text9 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text9 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top9:hover img {
+  scale: 1.1;
+}
+
+.card-top9 img {
+  width: 90%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm9{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm9 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm9 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm9  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+/* card 10 */
+
+
+
+.card10{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-shrink: 0;
+    width: 86%; 
+
+}
+
+.card-top10 {
+  width: 100%;
+  height: 50vh;
+  background-color: #AEE0F9;
+  position: relative;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.card-top-text10 {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.card-top-text10 button {
+  padding: 0.2rem 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid black;
+  background-color: white;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 1.275rem;
+  font-family: midnight;
+}
+
+.card-top-text10 span {
+  font-size: 1rem;
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.card-btm-text10 {
+  background-color: #fff;
+  padding: 0.5rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.3rem;
+  font-family: figtree;
+  font-size: 0.75rem;
+  border: 1px solid black;
+  font-weight: 100;
+  gap: 0.17rem;
+}
+
+.card-top10:hover img {
+  scale: 1.1;
+}
+
+.card-top10 img {
+  width: 90%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  align-items: center;
+  transition: all ease 0.3s;
+  padding-top: 2rem;
+}
+
+
+.card-btm10{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+     font-family: Reckless;
+     align-items: start;
+      width: 100%;
+}
+
+.card-btm10 h1{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.card-btm10 h3{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+}
+
+.card-btm10  p{
+    font-size: 0.875rem;
+    font-weight: 100;
+    font-family: figtree;
+    color: #81817d;
+   
+}
+
+
+
+
+/* L- 1024px */
+
+@media (min-width: 1024px) {
+  nav {
+    width: 100%;
+    background-color: #fffefb;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    font-family: Reckless;
+    font-size: 0.8rem;
+    position: fixed;
+  }
+
+  nav .nav-part-1 {
+    display: flex;
+    gap: 1rem;
+    width: 30%;
+  }
+
+  nav i {
+    display: none;
+  }
+
+  .nav-part-1 h3 {
+    font-weight: 300;
+    font-size: 1.5rem;
+  }
+
+  nav .nav-part-2 {
+    width: 5%;
+
+    display: flex;
+  }
+
+  nav .nav-part-3 {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 1rem;
+    width: 33%;
+  }
+
+  .nav-part-3 h3 {
+    font-weight: 300;
+    display: block;
+    font-size: 1.5rem;
+    white-space: nowrap;
+  }
+
+  .nav-part-3 svg {
+  }
+
+  #section-1 h1 {
+    width: 30%;
+  }
+
+  #section-1 {
+    width: 100%;
+    background-image: url("images/AlpineBerry.webp");
+    background-size: cover;
+    background-position: center;
+    text-align: start;
+    padding: 3rem 2rem;
+  }
+
+  #section-1 p {
+    width: 35%;
+  }
+
+  #section-1 button {
+    width: fit-content;
+    padding: 1rem 4rem;
+    border: none;
+    background-color: #2a2857;
+    color: white;
+    border-radius: 2rem;
+    font-family: figtree;
+    font-size: 1.1rem;
+  }
+
+
+  .section2-text h1 {
+ 
+  width: 50%;
+  
+}
+}
